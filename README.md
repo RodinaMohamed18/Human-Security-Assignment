@@ -18,17 +18,6 @@ The objective is to understand attacker techniques, evidence collection, and pro
 
 ⸻
 
-📂 Project Structure
-
-/report/            → Short written report (objective, actions, findings, mitigations)
-/slides/            → Slide deck summarizing the exercise
-/evidence/          → Screenshots (OSINT, metadata, phishing logs)
-/README.md          → This file
-/ethics/pledge.txt  → One-line signed ethics statement
-
-
-⸻
-
 🧪 Tasks Performed
 
 1️⃣ Simulated OSINT (Maltego)
