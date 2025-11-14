@@ -1,10 +1,3 @@
-تمام جدًا — المعلومات دي كافية أحوّلها لك لملف README.md احترافي جاهز للرفع على GitHub.
-هعملّهولِك بشكل منسّق، وواضح، ويبان إنك عاملاه كمشروع Security Lab.
-
-لو عايزة أعدّله بعد كده أو أضيف صور قولي، لكن ده إصدار جاهز:
-
-⸻
-
 🛡️ Cybersecurity Lab Assignment — OSINT, Metadata Analysis & Phishing Simulation
 
 Target Environment: OWASP Juice Shop (Local VM / Container)
@@ -111,4 +104,4 @@ No real systems, domains, or users were targeted.
 ⸻
 ✍️ Ethics Pledge
 
-A signed one-line pledge is included in /ethics/pledge.txt confirming lab-only testing.
+A signed one-line pledge is included in https://drive.google.com/drive/folders/1YnQzOcsq5pPbjniO087zMPNFpRo47cNB  confirming lab-only testing.
